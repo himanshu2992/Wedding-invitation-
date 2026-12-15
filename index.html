@@ -1,0 +1,1512 @@
+<!DOCTYPE html>
+<html class="locked" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Anshika &amp; Suraj - Wedding Invitation</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Allura&amp;family=Cinzel:wght@400;500;600;700;800;900&amp;family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&amp;family=Dancing+Script:wght@400;500;600;700&amp;family=Great+Vibes&amp;family=Italianno&amp;family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;family=Marcellus&amp;family=Noto+Nastaliq+Urdu:wght@400;500;600;700&amp;family=Passions+Conflict&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&amp;family=Noto+Serif+Devanagari:wght@500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="assets/index-DnYWDDIM.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+    <style>
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background: #f9f7f1
+        }
+
+        .rsvp-select {
+            display: block;
+            width: 100%;
+            height: 2.5rem;
+            border-radius: .375rem;
+            padding: 0 .75rem;
+            font-size: .875rem;
+            background: hsl(var(--artwork-field) / .94);
+            border: 1px solid hsl(95 20% 30% / .5);
+            color: inherit
+        }
+
+        
+
+        #slides>div {
+            transition: opacity .8s ease
+        }
+
+        #heroVideo {
+            background: #222 center/cover
+        }
+
+        .toast-ok {
+            position: fixed;
+            left: 50%;
+            bottom: 24px;
+            transform: translateX(-50%);
+            background: #3E5634;
+            color: #fff;
+            padding: .7rem 1.2rem;
+            border-radius: 999px;
+            z-index: 200;
+            font-size: .9rem;
+            box-shadow: 0 6px 24px rgba(0, 0, 0, .25)
+        }
+    </style>
+</head>
+
+<body>
+    <div id="root"><canvas id="confetti"></canvas>
+        <div data-invitation-page="true">
+            <style>
+                [data-invitation-page] h1,
+                [data-invitation-page] [data-couple-amp] {
+                    font-family: 'Great Vibes', 'Dancing Script', cursive !important;
+                }
+
+                [data-invitation-page] h1,
+                [data-invitation-page] [data-couple-amp] {
+                    color: #3E5634 !important;
+                }
+
+                [data-invitation-page] [data-invitation-message] {
+                    font-family: 'Cormorant Garamond', serif !important;
+                }
+
+                [data-invitation-page] [data-invitation-message] {
+                    color: #3E5634 !important;
+                }
+
+                [data-invitation-page] [data-couple-subtext] {
+                    color: #3E5634 !important;
+                }
+            </style>
+            <div class="min-h-screen"
+                style="--primary: 95 20% 30%; --primary-foreground: 45 40% 97%; --background: 45 38% 96%; --foreground: 95 25% 16%; --card: 45 42% 94%; --card-foreground: 95 25% 16%; --muted-foreground: 95 12% 38%; --cream: 42 40% 93%; --gold: 40 45% 45%; --gold-light: 42 50% 78%; --border: 45 25% 82%; --font-calligraphy: 'Dancing Script', cursive; background-color: rgb(249, 247, 241); color: rgb(39, 51, 31);">
+                <audio id="bgm" loop="" preload="auto" src="assets/track3.mp3"></audio>
+                <div class="fixed inset-0 pointer-events-none z-0"
+                    style="background-image: url(&quot;data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c9a96e' fill-opacity='0.02'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E&quot;);">
+                </div>
+                <div class="fixed top-4 right-4 z-50 flex gap-2" id="musicWrap"><button
+                        class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 border hover:text-accent-foreground h-10 w-10 border-primary/50 text-primary-foreground bg-primary hover:bg-primary/90 backdrop-blur-sm shadow-gold"
+                        id="musicBtn" type="button"><svg class="lucide lucide-volume2" fill="none" height="16"
+                            stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z">
+                            </path>
+                            <path d="M16 9a5 5 0 0 1 0 6"></path>
+                            <path d="M19.364 18.364a9 9 0 0 0 0-12.728"></path>
+                        </svg></button></div>
+                <section class="relative min-h-screen w-full overflow-hidden flex items-center justify-center"
+                    data-hero="" style="background-color: rgb(15, 15, 15);"><video
+                        class="absolute inset-0 h-full w-full object-cover" id="heroVideo" playsinline=""
+                        poster="assets/hero-poster.jpg" preload="auto" src="assets/demo-royal-grace.mp4"
+                        webkit-playsinline=""></video><button aria-label="Tap to open the invitation" id="tap"
+                        type="button"></button>
+                    <div class="relative -top-16 md:-top-20 z-10 flex w-full flex-col items-center justify-center px-6 text-center pointer-events-none z2"
+                        style="opacity: 1; transform: none;">
+                        <div class="invocation rv" style="--i:0">|| श्री गणेशाय नमः ||</div>
+                        <p class="invite-msg rv" data-invitation-message="true" style="--i:1">With the blessings of Lord
+                            Ganesha and the love &amp; support of our families, we cordially invite you to the wedding
+                            ceremony of</p>
+                        <div class="my-3 flex items-center justify-center gap-3 rv" style=";--i:2">
+                            <div class="h-px w-16" style="background-color: rgba(59, 68, 50, 0.45);"></div><svg
+                                class="lucide lucide-heart" fill="currentColor" height="10" stroke="currentColor"
+                                stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                style="color: rgb(59, 68, 50);" viewbox="0 0 24 24" width="10"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z">
+                                </path>
+                            </svg>
+                            <div class="h-px w-16" style="background-color: rgba(59, 68, 50, 0.45);"></div>
+                        </div>
+                        <h1 class="font-dancing text-6xl leading-none md:text-9xl rv" data-couple-name="groom"
+                            style="color: rgb(59, 68, 50); text-shadow: rgba(255, 255, 255, 0.6) 0px 2px 14px; opacity: 1; transform: none;;--i:3">
+                            Anshika</h1>
+                        <p class="font-display text-sm md:text-base text-primary/85 italic leading-snug whitespace-pre-line mt-1 mb-3 px-4 max-w-md mx-auto text-center drop-shadow-[0_1px_4px_rgba(0,0,0,0.5)] rv"
+                            data-couple-subtext="groom" style=";--i:4">Daughter of Late. Mr Vinay Kumar Shrivastava
+                            and Mrs. Saroj Shrivastava</p>
+                        <p class="my-2 font-dancing text-3xl md:text-4xl rv" data-couple-amp="true"
+                            style="color: rgba(59, 68, 50, 0.8); text-shadow: rgba(255, 255, 255, 0.55) 0px 2px 10px; opacity: 0.85;;--i:5">
+                            &amp;</p>
+                        <h1 class="font-dancing text-6xl leading-none md:text-9xl rv" data-couple-name="bride"
+                            style="color: rgb(59, 68, 50); text-shadow: rgba(255, 255, 255, 0.6) 0px 2px 14px; opacity: 1; transform: none;;--i:6">
+                            Suraj</h1>
+                        <p class="font-display text-sm md:text-base text-primary/85 italic leading-snug whitespace-pre-line mt-1 mb-3 px-4 max-w-md mx-auto text-center drop-shadow-[0_1px_4px_rgba(0,0,0,0.5)] rv"
+                            data-couple-subtext="bride" style=";--i:7">Son of Mr. Ajay Prakash Shrivastava
+                            and Mrs. Aparana Shrivastava</p>
+                    </div>
+                    <div class="absolute inset-x-0 bottom-20 z-10 flex flex-col items-center gap-2 pointer-events-none rv z2"
+                        style="--i:8"><span class="text-sm uppercase font-bold tracking-widest"
+                            style="color: rgb(59, 68, 50); text-shadow: rgba(255, 255, 255, 0.95) 0px 1px 2px, rgba(255, 255, 255, 0.85) 0px 0px 10px;">Scroll</span><svg
+                            class="lucide lucide-chevron-down" fill="none" height="28" stroke="currentColor"
+                            stroke-linecap="round" stroke-linejoin="round" stroke-width="3.25"
+                            style="filter: drop-shadow(rgba(255, 255, 255, 0.9) 0px 1px 2px) drop-shadow(rgba(255, 255, 255, 0.7) 0px 0px 6px); color: rgb(59, 68, 50);"
+                            viewbox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg">
+                            <path d="m6 9 6 6 6-6"></path>
+                        </svg></div>
+                </section>
+                <div
+                    style="background-color: rgb(214, 197, 172); background-image: url(assets/royal-grace-welcome-bg.jpg), url(assets/royal-grace-general-bg.jpg); background-position: center top, center 140.489vw; background-repeat: no-repeat, repeat-y; background-size: 100% auto, 100% auto;">
+                    <section class="relative px-10 py-24 md:px-14 md:py-32 overflow-hidden sr">
+                        <div class="max-w-2xl mx-auto text-center relative">
+                            <div class="flex items-center justify-center gap-3 mb-8">
+                                <div class="h-px w-20"
+                                    style="background: linear-gradient(to right, transparent, rgb(138, 122, 78));">
+                                </div><svg class="lucide lucide-heart" fill="currentColor" height="14"
+                                    stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2" style="color: rgb(138, 122, 78);" viewbox="0 0 24 24" width="14"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z">
+                                    </path>
+                                </svg>
+                                <div class="h-px w-20"
+                                    style="background: linear-gradient(to left, transparent, rgb(138, 122, 78));"></div>
+                            </div><!-- prettier-ignore -->
+                           <p class="font-calligraphic text-2xl md:text-3xl leading-relaxed italic break-words" style="color: rgb(59, 68, 50); text-shadow: rgba(255, 255, 255, 0.5) 0px 1px 6px;"><span>With Love<br>Anshika &amp; Suraj ♥</span></p>
+                            <div class="flex items-center justify-center gap-3 mt-8">
+                                <div class="h-px w-20"
+                                    style="background: linear-gradient(to right, transparent, rgb(138, 122, 78));">
+                                </div><svg class="lucide lucide-heart" fill="currentColor" height="14"
+                                    stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2" style="color: rgb(138, 122, 78);" viewbox="0 0 24 24" width="14"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z">
+                                    </path>
+                                </svg>
+                                <div class="h-px w-20"
+                                    style="background: linear-gradient(to left, transparent, rgb(138, 122, 78));"></div>
+                            </div>
+                        </div>
+                    </section>
+                    <div class="[&amp;&gt;section]:px-12 min-[400px]:[&amp;&gt;section]:px-[4.5rem] sm:[&amp;&gt;section]:px-20 md:[&amp;&gt;section]:px-24"
+                        style="--artwork-field: 38 45% 90%; background-position: center top; background-repeat: repeat-y; background-size: 100% auto;">
+                        <section class="py-16 md:py-20 px-6 relative overflow-hidden sr"
+                            style="opacity: 1; transform: none;"><svg
+                                class="absolute top-0 left-1/2 w-[calc(100%-5rem)] max-w-xl -translate-x-1/2"
+                                fill="none" style="color: rgb(107, 125, 85);" viewbox="0 0 400 40"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 20 Q50 5 100 20 Q150 35 200 20 Q250 5 300 20 Q350 35 400 20" opacity="0.3"
+                                    stroke="currentColor" stroke-width="1"></path>
+                                <path d="M0 20 Q50 10 100 20 Q150 30 200 20 Q250 10 300 20 Q350 30 400 20" opacity="0.2"
+                                    stroke="currentColor" stroke-width="0.5"></path>
+                                <circle cx="50" cy="27.979959892832436" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="100" cy="21.12896006447894" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="150" cy="12.179759058679224" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="200" cy="17.764676014408593" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="250" cy="27.50399981419791" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="300" cy="23.296947881934052" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="350" cy="12.96243392022664" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                            </svg>
+                            <div class="text-center"><svg aria-hidden="true" height="0" style="position: absolute;"
+                                    width="0">
+                                    <defs>
+                                        <clippath clippathunits="objectBoundingBox" id="royal-heart-clip">
+                                            <path
+                                                d="M0.5,0.96 C0.5,0.96 0.06,0.70 0.06,0.36 C0.06,0.18 0.20,0.06 0.32,0.06 C0.42,0.06 0.48,0.14 0.5,0.24 C0.52,0.14 0.58,0.06 0.68,0.06 C0.80,0.06 0.94,0.18 0.94,0.36 C0.94,0.70 0.5,0.96 0.5,0.96 Z">
+                                            </path>
+                                        </clippath>
+                                    </defs>
+                                </svg>
+                                <div style="opacity: 1; transform: none;">
+                                    <h2 class="font-calligraphy text-4xl md:text-5xl mb-3"
+                                        data-final="Our forever begins" id="heartTitle"
+                                        style="color: rgb(74, 92, 61); text-shadow: rgba(250, 249, 244, 0.8) 0px 1px 6px;">
+                                        Scratch to Reveal</h2>
+                                    <div class="flex items-center justify-center gap-3 my-6">
+                                        <div class="w-16 h-px bg-primary/30"></div><svg
+                                            class="lucide lucide-heart text-primary opacity-50" fill="currentColor"
+                                            height="10" stroke="currentColor" stroke-linecap="round"
+                                            stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="10"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z">
+                                            </path>
+                                        </svg>
+                                        <div class="w-16 h-px bg-primary/30"></div>
+                                    </div>
+                                </div>
+                                <div class="relative mx-auto aspect-[13/12] w-full max-w-[220px] sm:max-w-[260px]">
+                                    <div aria-hidden="true" class="absolute inset-0 pointer-events-none"
+                                        style='clip-path: url("#royal-heart-clip"); background: none; filter: drop-shadow(rgba(60, 70, 50, 0.3) 0px 10px 18px);'>
+                                    </div>
+                                    <div class="absolute inset-0 overflow-hidden"
+                                        style='clip-path: url("#royal-heart-clip");'>
+                                        <div class="absolute inset-0 flex flex-col items-center justify-center px-6 text-center"
+                                            style="background-color: rgb(249, 247, 241); background-image: radial-gradient(rgba(254, 253, 251, 0.9) 0%, rgba(239, 234, 220, 0.5) 70%, rgba(226, 219, 202, 0.6) 100%), radial-gradient(circle at 1px 1px, rgba(68, 89, 54, 0.1) 1px, transparent 1.5px), repeating-linear-gradient(45deg, rgba(0, 0, 0, 0.04) 0px, rgba(0, 0, 0, 0.04) 1px, transparent 1px, transparent 8px), repeating-linear-gradient(-45deg, rgba(0, 0, 0, 0.03) 0px, rgba(0, 0, 0, 0.03) 1px, transparent 1px, transparent 10px); background-size: auto, 12px 12px, auto, auto;">
+                                            <p class="font-calligraphic text-xl mb-1 italic"
+                                                style="color: rgb(74, 92, 61); opacity: 1; transform: none;">You're
+                                                Invited!</p>
+                                            <p class="font-display text-base font-bold" style="color: rgb(39, 51, 31);">
+                                                February 2, 2027</p>
+                                            <p class="font-calligraphic text-sm" style="color: rgb(79, 100, 64);">
+                                                Tuesday</p>
+                                            <p class="text-[10px] mt-1" style="color: rgb(95, 109, 85);">10:00 AM</p>
+                                        </div>
+                                        <div aria-hidden="true" class="absolute inset-0 pointer-events-none"
+                                            style="background: radial-gradient(rgba(0, 0, 0, 0) 78%, rgba(20, 8, 0, 0.55) 92%, rgba(10, 4, 0, 0.85) 100%); mix-blend-mode: multiply;">
+                                        </div>
+                                        <div aria-hidden="true" class="absolute inset-0 pointer-events-none"
+                                            style="background: radial-gradient(at 38% 22%, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0) 32%);">
+                                        </div>
+                                    </div><svg aria-hidden="true"
+                                        class="absolute inset-0 w-full h-full pointer-events-none"
+                                        preserveaspectratio="none" viewbox="0 0 100 100">
+                                        <path
+                                            d="M50,96 C50,96 6,70 6,36 C6,18 20,6 32,6 C42,6 48,14 50,24 C52,14 58,6 68,6 C80,6 94,18 94,36 C94,70 50,96 50,96 Z"
+                                            fill="none" opacity="0.7" stroke="hsl(95, 22%, 32%)" stroke-width="1.2"
+                                            vector-effect="non-scaling-stroke"></path>
+                                    </svg>
+                                    <div class="fixed inset-0 pointer-events-none z-[80]" style="opacity: 0;">
+                                        <div class="absolute"
+                                            style="left: 19.1015%; top: -8.71521%; width: 3px; height: 21.4268px; border-radius: 2px; background: rgb(246, 243, 234); transform: translateX(-67.9945px) translateY(842.4px) rotate(720deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 72.9603%; top: -7.09222%; width: 3px; height: 49.2504px; border-radius: 2px; background: rgb(179, 194, 163); transform: translateX(55.9871px) translateY(842.4px) rotate(-720deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 49.3218%; top: -6.54263%; width: 3px; height: 41.7129px; border-radius: 2px; background: rgb(179, 194, 163); transform: translateX(48.7079px) translateY(842.4px) rotate(-720deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 73.1295%; top: -7.69263%; width: 3px; height: 25.3688px; border-radius: 2px; background: rgb(79, 100, 64); transform: translateX(-24.8254px) translateY(842.4px) rotate(-720deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 98.7821%; top: -14.9989%; width: 3px; height: 44.2415px; border-radius: 2px; background: rgb(230, 211, 168); transform: translateX(94.8167px) translateY(842.4px) rotate(720deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 91.9092%; top: -12.2988%; width: 3px; height: 23.5712px; border-radius: 2px; background: rgb(230, 211, 168); transform: translateX(82.8487px) translateY(842.4px) rotate(720deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 55.6317%; top: -11.5488%; width: 6.07732px; height: 9.24841px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(-65.6391px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 50.3721%; top: -7.29153%; width: 11.9553px; height: 10.6951px; border-radius: 50%; background: rgb(79, 100, 64); transform: translateX(-47.1623px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 80.0944%; top: -6.97458%; width: 9.52434px; height: 11.1585px; border-radius: 50%; background: rgb(246, 243, 234); transform: translateX(-89.5186px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 89.3568%; top: -14.0065%; width: 11.9635px; height: 11.1988px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(48.8435px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 83.6344%; top: -10.4026%; width: 7.90058px; height: 6.04051px; border-radius: 50%; background: rgb(79, 100, 64); transform: translateX(46.597px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 74.2289%; top: -13.5219%; width: 10.4559px; height: 6.14063px; border-radius: 50%; background: rgb(179, 194, 163); transform: translateX(30.0914px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 51.8496%; top: -8.166%; width: 10.4579px; height: 7.10609px; border-radius: 50%; background: rgb(79, 100, 64); transform: translateX(15.1051px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 57.3786%; top: -8.48223%; width: 10.6129px; height: 6.44356px; border-radius: 50%; background: rgb(179, 194, 163); transform: translateX(-60.1626px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 54.4522%; top: -9.2053%; width: 8.33151px; height: 6.16821px; border-radius: 50%; background: rgb(179, 194, 163); transform: translateX(8.68811px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 17.9888%; top: -6.31674%; width: 10.7268px; height: 11.7522px; border-radius: 50%; background: rgb(246, 243, 234); transform: translateX(-32.1347px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 25.7372%; top: -14.2518%; width: 8.21154px; height: 6.14961px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(28.5926px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 36.105%; top: -12.9206%; width: 9.94702px; height: 6.87278px; border-radius: 50%; background: rgb(246, 243, 234); transform: translateX(-44.0293px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 39.1717%; top: -6.4541%; width: 6.97372px; height: 8.17274px; border-radius: 50%; background: rgb(246, 243, 234); transform: translateX(-66.423px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 1.4187%; top: -8.83645%; width: 11.261px; height: 6.05723px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(24.233px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 34.2244%; top: -12.6814%; width: 7.81662px; height: 10.3474px; border-radius: 50%; background: rgb(179, 194, 163); transform: translateX(67.3486px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 53.2154%; top: -12.8177%; width: 6.46868px; height: 6.93798px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(-76.7636px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 23.589%; top: -8.8884%; width: 10.9584px; height: 8.61393px; border-radius: 50%; background: rgb(246, 243, 234); transform: translateX(-25.2621px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 55.8468%; top: -8.6322%; width: 10.7794px; height: 6.01786px; border-radius: 50%; background: rgb(246, 243, 234); transform: translateX(98.3387px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 19.3197%; top: -12.9219%; width: 11.8921px; height: 6.89118px; border-radius: 50%; background: rgb(179, 194, 163); transform: translateX(53.0044px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 82.2085%; top: -10.2471%; width: 7.16111px; height: 7.07009px; border-radius: 50%; background: rgb(79, 100, 64); transform: translateX(69.7126px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 38.9494%; top: -10.1494%; width: 11.8149px; height: 7.32162px; border-radius: 50%; background: rgb(79, 100, 64); transform: translateX(-69.5953px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 75.075%; top: -10.1542%; width: 6.0356px; height: 9.12239px; border-radius: 50%; background: rgb(246, 243, 234); transform: translateX(-87.1227px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 48.0487%; top: -14.46%; width: 9.51198px; height: 11.282px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(-76.4124px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 16.6449%; top: -5.27267%; width: 11.418px; height: 10.5791px; border-radius: 50%; background: rgb(179, 194, 163); transform: translateX(24.4706px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 36.5647%; top: -5.11215%; width: 11.3646px; height: 10.379px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(24.1315px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 37.3361%; top: -7.43091%; width: 11.2581px; height: 9.20793px; border-radius: 50%; background: rgb(79, 100, 64); transform: translateX(-97.5285px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 89.8175%; top: -8.74137%; width: 11.6241px; height: 6.60994px; border-radius: 50%; background: rgb(179, 194, 163); transform: translateX(-73.9208px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 61.5485%; top: -6.43752%; width: 9.8594px; height: 6.25657px; border-radius: 50%; background: rgb(79, 100, 64); transform: translateX(-59.8038px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 56.4938%; top: -7.5502%; width: 10.899px; height: 11.7186px; border-radius: 50%; background: rgb(179, 194, 163); transform: translateX(48.69px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 77.467%; top: -5.20014%; width: 7.71829px; height: 10.5724px; border-radius: 50%; background: rgb(179, 194, 163); transform: translateX(56.845px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 11.9264%; top: -8.43122%; width: 8.51458px; height: 11.2674px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(-98.3269px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 71.6967%; top: -14.8766%; width: 6.3738px; height: 7.39517px; border-radius: 50%; background: rgb(246, 243, 234); transform: translateX(-35.6289px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 99.2346%; top: -6.88951%; width: 10.738px; height: 11.2088px; border-radius: 50%; background: rgb(179, 194, 163); transform: translateX(39.9207px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 66.9116%; top: -8.391%; width: 7.96227px; height: 11.8504px; border-radius: 50%; background: rgb(179, 194, 163); transform: translateX(82.219px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 12.981%; top: -13.0374%; width: 7.89256px; height: 8.8347px; border-radius: 50%; background: rgb(179, 194, 163); transform: translateX(-82.0828px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 6.71997%; top: -6.15768%; width: 11.5709px; height: 6.80612px; border-radius: 50%; background: rgb(179, 194, 163); transform: translateX(-60.0601px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 84.3711%; top: -12.8153%; width: 6.64778px; height: 8.15948px; border-radius: 50%; background: rgb(246, 243, 234); transform: translateX(64.3285px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 22.5172%; top: -9.03072%; width: 7.24637px; height: 9.64112px; border-radius: 50%; background: rgb(246, 243, 234); transform: translateX(-25.976px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 66.6335%; top: -8.93741%; width: 6.62805px; height: 10.6177px; border-radius: 50%; background: rgb(79, 100, 64); transform: translateX(6.12495px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 48.1038%; top: -8.38419%; width: 11.1994px; height: 10.0095px; border-radius: 50%; background: rgb(246, 243, 234); transform: translateX(-78.7307px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 72.3677%; top: -14.3429%; width: 9.49999px; height: 11.4624px; border-radius: 50%; background: rgb(79, 100, 64); transform: translateX(24.6281px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 42.8325%; top: -13.9519%; width: 11.174px; height: 10.4939px; border-radius: 50%; background: rgb(179, 194, 163); transform: translateX(-51.1743px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 99.4267%; top: -5.90697%; width: 7.61745px; height: 7.40452px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(77.6228px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 16.3019%; top: -13.7373%; width: 7.88928px; height: 11.0129px; border-radius: 50%; background: rgb(179, 194, 163); transform: translateX(74.8694px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 85.6684%; top: -14.6936%; width: 11.5555px; height: 7.57009px; border-radius: 50%; background: rgb(246, 243, 234); transform: translateX(-83.0777px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 5.48544%; top: -7.81648%; width: 10.615px; height: 11.1777px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(-1.47776px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 66.6493%; top: -6.28898%; width: 6.35059px; height: 10.9289px; border-radius: 50%; background: rgb(179, 194, 163); transform: translateX(-12.9144px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 32.102%; top: -8.63548%; width: 9.54603px; height: 7.2503px; border-radius: 50%; background: rgb(79, 100, 64); transform: translateX(-85.5587px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 77.0749%; top: -11.6678%; width: 9.37495px; height: 6.71302px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(-10.1824px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 6.12862%; top: -8.48698%; width: 7.18483px; height: 7.21476px; border-radius: 50%; background: rgb(179, 194, 163); transform: translateX(90.8626px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 74.9138%; top: -12.4153%; width: 9.37728px; height: 6.71903px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(27.1994px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 83.9369%; top: -6.17949%; width: 11.2397px; height: 6.89666px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(-67.1819px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 18.5572%; top: -5.45267%; width: 7.03068px; height: 10.6672px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(19.0879px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 98.5312%; top: -13.6537%; width: 8.8597px; height: 11.3683px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(80.3702px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 50.1257%; top: -8.43596%; width: 6.60491px; height: 9.225px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(-21.5604px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 48.6547%; top: -10.2734%; width: 10.5434px; height: 7.7297px; border-radius: 50%; background: rgb(246, 243, 234); transform: translateX(1.57309px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 26.9798%; top: -9.81793%; width: 8.22139px; height: 9.11233px; border-radius: 50%; background: rgb(179, 194, 163); transform: translateX(-98.3378px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 26.4079%; top: -5.33201%; width: 6.31402px; height: 6.75005px; border-radius: 50%; background: rgb(246, 243, 234); transform: translateX(52.0168px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 5.49108%; top: -5.33909%; width: 6.13652px; height: 6.49929px; border-radius: 50%; background: rgb(246, 243, 234); transform: translateX(-15.5608px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 78.1873%; top: -13.876%; width: 8.91561px; height: 7.40669px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(-75.8183px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 0.203822%; top: -14.3328%; width: 10.4585px; height: 8.26701px; border-radius: 50%; background: rgb(246, 243, 234); transform: translateX(-52.3419px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 96.8979%; top: -14.9782%; width: 6.50494px; height: 7.18096px; border-radius: 50%; background: rgb(79, 100, 64); transform: translateX(-78.0624px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 38.7136%; top: -12.576%; width: 9.71648px; height: 7.1695px; border-radius: 50%; background: rgb(79, 100, 64); transform: translateX(-10.8091px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 64.0342%; top: -5.81347%; width: 8.49866px; height: 10.5526px; border-radius: 50%; background: rgb(246, 243, 234); transform: translateX(17.3599px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 50.548%; top: -7.97623%; width: 9.38712px; height: 10.9244px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(-32.396px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 13.6065%; top: -5.78917%; width: 10.1856px; height: 8.61476px; border-radius: 50%; background: rgb(79, 100, 64); transform: translateX(81.8654px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 36.6511%; top: -5.95236%; width: 6.22498px; height: 8.41385px; border-radius: 50%; background: rgb(179, 194, 163); transform: translateX(-32.1328px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 67.7365%; top: -12.537%; width: 6.75457px; height: 8.89509px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(-71.7006px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 29.0476%; top: -13.692%; width: 6.96724px; height: 9.14684px; border-radius: 50%; background: rgb(179, 194, 163); transform: translateX(48.5146px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 37.1018%; top: -12.1948%; width: 7.96418px; height: 11.3661px; border-radius: 50%; background: rgb(79, 100, 64); transform: translateX(-85.7994px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 16.4819%; top: -7.4246%; width: 6.22019px; height: 8.06303px; border-radius: 50%; background: rgb(79, 100, 64); transform: translateX(-44.3097px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 39.0867%; top: -12.7569%; width: 10.239px; height: 6.25707px; border-radius: 50%; background: rgb(246, 243, 234); transform: translateX(-60.3703px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 19.0429%; top: -5.21473%; width: 10.8987px; height: 8.10656px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(-67.2853px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 82.0585%; top: -14.4004%; width: 11.2997px; height: 8.20819px; border-radius: 50%; background: rgb(79, 100, 64); transform: translateX(43.6826px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 15.3766%; top: -8.71141%; width: 11.1778px; height: 10.1153px; border-radius: 50%; background: rgb(246, 243, 234); transform: translateX(12.3791px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 81.0748%; top: -13.3396%; width: 10.0076px; height: 7.4671px; border-radius: 50%; background: rgb(179, 194, 163); transform: translateX(7.44475px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 27.6816%; top: -5.8718%; width: 8.12708px; height: 9.66735px; border-radius: 50%; background: rgb(79, 100, 64); transform: translateX(-4.87472px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 41.9069%; top: -14.1217%; width: 10.8346px; height: 10.1628px; border-radius: 50%; background: rgb(79, 100, 64); transform: translateX(34.7931px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 37.915%; top: -12.9658%; width: 9.30567px; height: 7.66978px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(13.8016px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 4.19175%; top: -6.56704%; width: 11.2401px; height: 11.4147px; border-radius: 50%; background: rgb(79, 100, 64); transform: translateX(7.03583px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 23.175%; top: -8.0944%; width: 11.2214px; height: 6.33436px; border-radius: 50%; background: rgb(79, 100, 64); transform: translateX(-17.6275px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 78.4385%; top: -11.4103%; width: 6.67964px; height: 6.44796px; border-radius: 50%; background: rgb(246, 243, 234); transform: translateX(50.3111px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 49.1356%; top: -7.04425%; width: 11.2932px; height: 7.91048px; border-radius: 50%; background: rgb(79, 100, 64); transform: translateX(63.8516px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 48.9365%; top: -14.147%; width: 8.26343px; height: 11.0728px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(-99.0138px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 55.7269%; top: -14.4325%; width: 10.4129px; height: 6.06492px; border-radius: 50%; background: rgb(179, 194, 163); transform: translateX(-49.8214px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 75.091%; top: -6.28695%; width: 9.17422px; height: 10.0825px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(-45.7717px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 89.7437%; top: -14.7079%; width: 10.971px; height: 10.3533px; border-radius: 50%; background: rgb(179, 194, 163); transform: translateX(46.7607px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 92.5642%; top: -8.10126%; width: 11.167px; height: 6.95399px; border-radius: 50%; background: rgb(179, 194, 163); transform: translateX(56.1352px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 22.5197%; top: -9.57456%; width: 7.61285px; height: 7.99007px; border-radius: 50%; background: rgb(79, 100, 64); transform: translateX(55.8007px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 0.0109638%; top: -10.2412%; width: 10.5616px; height: 6.30768px; border-radius: 50%; background: rgb(246, 243, 234); transform: translateX(-55.1141px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 4.88206%; top: -8.98677%; width: 8.47905px; height: 11.6752px; border-radius: 50%; background: rgb(79, 100, 64); transform: translateX(3.45009px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 23.8178%; top: -8.68723%; width: 6.94793px; height: 8.76846px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(-82.5015px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 22.6355%; top: -10.936%; width: 7.61211px; height: 6.14778px; border-radius: 50%; background: rgb(246, 243, 234); transform: translateX(-43.3344px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                        </div>
+                                        <div class="absolute"
+                                            style="left: 59.9411%; top: -6.99957%; width: 11.8467px; height: 6.75547px; border-radius: 50%; background: rgb(230, 211, 168); transform: translateX(43.8031px) translateY(842.4px) rotate(-1080deg); opacity: 0;">
+                                        </div>
+                                    </div><canvas id="scratch"></canvas>
+                                </div>
+                            </div>
+                            <div class="mt-8 flex flex-col items-center relative"><button aria-expanded="false"
+                                    class="group inline-flex items-center gap-2 rounded-full px-6 py-3 text-xs md:text-sm font-semibold uppercase tracking-[0.18em] transition-all duration-300"
+                                    id="saveBtn"
+                                    style="background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); box-shadow: rgba(0, 0, 0, 0.45) 0px 12px 30px -12px;"
+                                    tabindex="0" type="button"><svg class="lucide lucide-calendar-plus" fill="none"
+                                        height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                        stroke-width="2" viewbox="0 0 24 24" width="16"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M8 2v4"></path>
+                                        <path d="M16 2v4"></path>
+                                        <path d="M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8"></path>
+                                        <path d="M3 10h18"></path>
+                                        <path d="M16 19h6"></path>
+                                        <path d="M19 16v6"></path>
+                                    </svg>Save the Date</button></div>
+                        </section>
+                        <section class="py-16 md:py-20 px-6 relative overflow-hidden sr"
+                            style="opacity: 1; transform: none;"><svg
+                                class="absolute top-0 left-1/2 w-[calc(100%-5rem)] max-w-xl -translate-x-1/2"
+                                fill="none" style="color: rgb(107, 125, 85);" viewbox="0 0 400 40"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 20 Q50 5 100 20 Q150 35 200 20 Q250 5 300 20 Q350 35 400 20" opacity="0.3"
+                                    stroke="currentColor" stroke-width="1"></path>
+                                <path d="M0 20 Q50 10 100 20 Q150 30 200 20 Q250 10 300 20 Q350 30 400 20" opacity="0.2"
+                                    stroke="currentColor" stroke-width="0.5"></path>
+                                <circle cx="50" cy="27.979959892832436" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="100" cy="21.12896006447894" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="150" cy="12.179759058679224" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="200" cy="17.764676014408593" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="250" cy="27.50399981419791" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="300" cy="23.296947881934052" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="350" cy="12.96243392022664" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                            </svg>
+                            <div class="flex items-center justify-center gap-3 my-6">
+                                <div class="w-16 h-px bg-primary/30"></div><svg
+                                    class="lucide lucide-heart text-primary opacity-50" fill="currentColor" height="10"
+                                    stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2" viewbox="0 0 24 24" width="10" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z">
+                                    </path>
+                                </svg>
+                                <div class="w-16 h-px bg-primary/30"></div>
+                            </div>
+                            <div class="relative w-full max-w-md mx-auto rounded-xl overflow-hidden shadow-elegant select-none"
+                                style="aspect-ratio: 1.41593 / 1;">
+                                <div class="absolute inset-0 cursor-grab active:cursor-grabbing" draggable="false"
+                                    id="slides" style="touch-action: pan-y; user-select: none;">
+                                    <div class="absolute inset-0 pointer-events-none" style="opacity: 1;">
+                                        <div class="relative overflow-hidden bg-muted h-full w-full"><img alt=""
+                                                aria-hidden="true"
+                                                class="absolute inset-0 h-full w-full scale-110 object-cover blur-2xl opacity-70"
+                                                loading="lazy" src="assets/slide-1.jpeg" />
+                                            <div aria-hidden="true" class="absolute inset-0 bg-background/10"></div><img
+                                                alt="Wedding moment 1" class="relative h-full w-full object-contain"
+                                                loading="lazy" src="assets/slide-1.jpeg" />
+                                        </div>
+                                    </div>
+                                    <div class="absolute inset-0 pointer-events-none" style="opacity: 0;">
+                                        <div class="relative overflow-hidden bg-muted h-full w-full"><img alt=""
+                                                aria-hidden="true"
+                                                class="absolute inset-0 h-full w-full scale-110 object-cover blur-2xl opacity-70"
+                                                loading="lazy" src="assets/slide-2.jpeg" />
+                                            <div aria-hidden="true" class="absolute inset-0 bg-background/10"></div><img
+                                                alt="Wedding moment 2" class="relative h-full w-full object-contain"
+                                                loading="lazy" src="assets/slide-2.jpeg" />
+                                        </div>
+                                    </div>
+                                    <div class="absolute inset-0 pointer-events-none" style="opacity: 0;">
+                                        <div class="relative overflow-hidden bg-muted h-full w-full"><img alt=""
+                                                aria-hidden="true"
+                                                class="absolute inset-0 h-full w-full scale-110 object-cover blur-2xl opacity-70"
+                                                loading="lazy" src="assets/slide-3.jpeg" />
+                                            <div aria-hidden="true" class="absolute inset-0 bg-background/10"></div><img
+                                                alt="Wedding moment 3" class="relative h-full w-full object-contain"
+                                                loading="lazy" src="assets/slide-3.jpeg" />
+                                        </div>
+                                    </div>
+                                    <div class="absolute inset-0 pointer-events-none" style="opacity: 0;">
+                                        <div class="relative overflow-hidden bg-muted h-full w-full"><img alt=""
+                                                aria-hidden="true"
+                                                class="absolute inset-0 h-full w-full scale-110 object-cover blur-2xl opacity-70"
+                                                loading="lazy" src="assets/slide-4.jpeg" />
+                                            <div aria-hidden="true" class="absolute inset-0 bg-background/10"></div><img
+                                                alt="Wedding moment 4" class="relative h-full w-full object-contain"
+                                                loading="lazy" src="assets/slide-4.jpeg" />
+                                        </div>
+                                    </div>
+                                </div>
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-background/30 to-transparent pointer-events-none">
+                                </div>
+                                <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 pointer-events-none"
+                                    id="dots"><span class="h-2 rounded-full transition-all bg-primary w-4"></span><span
+                                        class="h-2 rounded-full transition-all bg-foreground/30 w-2"></span><span
+                                        class="h-2 rounded-full transition-all bg-foreground/30 w-2"></span><span
+                                        class="h-2 rounded-full transition-all bg-foreground/30 w-2"></span></div>
+                            </div>
+                        </section>
+                        <section class="py-16 md:py-20 px-6 relative overflow-hidden sr"
+                            style="opacity: 1; transform: none;"><svg
+                                class="absolute top-0 left-1/2 w-[calc(100%-5rem)] max-w-xl -translate-x-1/2"
+                                fill="none" style="color: rgb(107, 125, 85);" viewbox="0 0 400 40"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 20 Q50 5 100 20 Q150 35 200 20 Q250 5 300 20 Q350 35 400 20" opacity="0.3"
+                                    stroke="currentColor" stroke-width="1"></path>
+                                <path d="M0 20 Q50 10 100 20 Q150 30 200 20 Q250 10 300 20 Q350 30 400 20" opacity="0.2"
+                                    stroke="currentColor" stroke-width="0.5"></path>
+                                <circle cx="50" cy="27.979959892832436" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="100" cy="21.12896006447894" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="150" cy="12.179759058679224" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="200" cy="17.764676014408593" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="250" cy="27.50399981419791" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="300" cy="23.296947881934052" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="350" cy="12.96243392022664" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                            </svg>
+                            <div class="text-center relative">
+                                <h2 class="font-calligraphy text-4xl md:text-5xl text-primary mb-3">Counting Down to
+                                    Forever</h2>
+                                <div class="flex items-center justify-center gap-3 my-6">
+                                    <div class="w-16 h-px bg-primary/30"></div><svg
+                                        class="lucide lucide-heart text-primary opacity-50" fill="currentColor"
+                                        height="10" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                        stroke-width="2" viewbox="0 0 24 24" width="10"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z">
+                                        </path>
+                                    </svg>
+                                    <div class="w-16 h-px bg-primary/30"></div>
+                                </div>
+                                <div class="flex justify-center gap-2 sm:gap-4 md:gap-6">
+                                    <div class="text-center">
+                                        <div class="w-14 sm:w-20 md:w-24 px-1 py-2 sm:px-3 sm:py-3 md:py-4 mb-2 rounded-lg border border-primary/20 bg-primary/10 backdrop-blur-sm"
+                                            data-cd="d">
+                                            <div class="font-display text-2xl sm:text-4xl md:text-5xl font-bold text-foreground tabular-nums"
+                                                style="opacity: 1; transform: none;">47</div>
+                                        </div>
+                                        <p
+                                            class="text-[10px] sm:text-xs md:text-sm text-muted-foreground uppercase tracking-wider">
+                                            Days</p>
+                                    </div>
+                                    <div class="text-center">
+                                        <div class="w-14 sm:w-20 md:w-24 px-1 py-2 sm:px-3 sm:py-3 md:py-4 mb-2 rounded-lg border border-primary/20 bg-primary/10 backdrop-blur-sm"
+                                            data-cd="h">
+                                            <div class="font-display text-2xl sm:text-4xl md:text-5xl font-bold text-foreground tabular-nums"
+                                                style="opacity: 1; transform: none;">15</div>
+                                        </div>
+                                        <p
+                                            class="text-[10px] sm:text-xs md:text-sm text-muted-foreground uppercase tracking-wider">
+                                            Hours</p>
+                                    </div>
+                                    <div class="text-center">
+                                        <div class="w-14 sm:w-20 md:w-24 px-1 py-2 sm:px-3 sm:py-3 md:py-4 mb-2 rounded-lg border border-primary/20 bg-primary/10 backdrop-blur-sm"
+                                            data-cd="m">
+                                            <div class="font-display text-2xl sm:text-4xl md:text-5xl font-bold text-foreground tabular-nums"
+                                                style="opacity: 1; transform: none;">10</div>
+                                        </div>
+                                        <p
+                                            class="text-[10px] sm:text-xs md:text-sm text-muted-foreground uppercase tracking-wider">
+                                            Minutes</p>
+                                    </div>
+                                    <div class="text-center">
+                                        <div class="w-14 sm:w-20 md:w-24 px-1 py-2 sm:px-3 sm:py-3 md:py-4 mb-2 rounded-lg border border-primary/20 bg-primary/10 backdrop-blur-sm"
+                                            data-cd="s">
+                                            <div class="font-display text-2xl sm:text-4xl md:text-5xl font-bold text-foreground tabular-nums"
+                                                style="opacity: 0; transform: translateY(-5.0769px);">36</div>
+                                        </div>
+                                        <p
+                                            class="text-[10px] sm:text-xs md:text-sm text-muted-foreground uppercase tracking-wider">
+                                            Seconds</p>
+                                    </div>
+                                </div>
+                                <div class="fixed inset-0 pointer-events-none z-[80]" style="opacity: 0;">
+                                    <div class="absolute"
+                                        style="left: 9.68478%; top: -13.4124%; width: 3px; height: 38.5533px; border-radius: 2px; background: rgb(221, 60, 60); transform: translateX(-48.8275px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 6.86311%; top: -8.0859%; width: 3px; height: 47.7912px; border-radius: 2px; background: rgb(64, 191, 64); transform: translateX(33.3364px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 20.3051%; top: -14.2919%; width: 3px; height: 47.8751px; border-radius: 2px; background: rgb(240, 199, 117); transform: translateX(9.7714px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 3.51957%; top: -6.10498%; width: 3px; height: 38.111px; border-radius: 2px; background: rgb(64, 191, 64); transform: translateX(-90.8409px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 13.8163%; top: -8.08052%; width: 3px; height: 38.1403px; border-radius: 2px; background: rgb(240, 199, 117); transform: translateX(-45.5105px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 14.7895%; top: -11.3428%; width: 3px; height: 32.6503px; border-radius: 2px; background: rgb(163, 71, 209); transform: translateX(-70.5989px) translateY(842.4px) rotate(143.325deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 61.9417%; top: -8.60118%; width: 3px; height: 26.5911px; border-radius: 2px; background: rgb(163, 71, 209); transform: translateX(-87.5172px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 65.0465%; top: -6.59158%; width: 3px; height: 47.5237px; border-radius: 2px; background: rgb(221, 60, 60); transform: translateX(54.4202px) translateY(842.4px) rotate(614.342deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 20.2731%; top: -11.2716%; width: 3px; height: 30.1751px; border-radius: 2px; background: rgb(60, 140, 221); transform: translateX(-25.3523px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 91.7745%; top: -13.3017%; width: 3px; height: 31.9528px; border-radius: 2px; background: rgb(60, 140, 221); transform: translateX(96.7893px) translateY(842.4px) rotate(-251.568deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 79.3907%; top: -7.29864%; width: 3px; height: 28.605px; border-radius: 2px; background: rgb(240, 199, 117); transform: translateX(61.8567px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 31.1801%; top: -5.31287%; width: 3px; height: 27.5381px; border-radius: 2px; background: rgb(163, 71, 209); transform: translateX(-69.761px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 83.4775%; top: -13.5656%; width: 8.67277px; height: 6.39583px; border-radius: 50%; background: rgb(64, 191, 64); transform: translateX(-44.4616px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 77.1584%; top: -5.60872%; width: 9.85447px; height: 9.76333px; border-radius: 50%; background: rgb(221, 60, 60); transform: translateX(43.6523px) translateY(842.4px) rotate(-477.241deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 72.7596%; top: -13.781%; width: 11.4133px; height: 8.94834px; border-radius: 50%; background: rgb(223, 173, 73); transform: translateX(94.8711px) translateY(842.4px) rotate(3.9645deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 13.0654%; top: -5.55502%; width: 8.1212px; height: 10.2128px; border-radius: 50%; background: rgb(240, 199, 117); transform: translateX(51.0158px) translateY(842.4px) rotate(1080deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 84.1993%; top: -10.7861%; width: 7.53763px; height: 11.2492px; border-radius: 50%; background: rgb(163, 71, 209); transform: translateX(68.6517px) translateY(842.4px) rotate(-754.133deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 48.2776%; top: -10.6833%; width: 9.91938px; height: 6.74576px; border-radius: 50%; background: rgb(64, 191, 64); transform: translateX(66.0161px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 1.96968%; top: -9.83539%; width: 6.7124px; height: 7.74501px; border-radius: 50%; background: rgb(221, 60, 60); transform: translateX(29.8886px) translateY(842.4px) rotate(-526.949deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 11.4139%; top: -6.89815%; width: 11.2189px; height: 10.2326px; border-radius: 50%; background: rgb(64, 191, 64); transform: translateX(-16.9719px) translateY(842.4px) rotate(97.5087deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 90.5902%; top: -7.83286%; width: 8.87358px; height: 11.2749px; border-radius: 50%; background: rgb(163, 71, 209); transform: translateX(-81.1671px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 32.6528%; top: -5.77459%; width: 8.95099px; height: 10.4127px; border-radius: 50%; background: rgb(240, 199, 117); transform: translateX(-53.9643px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 6.51776%; top: -11.2605%; width: 10.501px; height: 11.6524px; border-radius: 50%; background: rgb(60, 140, 221); transform: translateX(55.5426px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 61.1884%; top: -8.46087%; width: 6.39372px; height: 9.35239px; border-radius: 50%; background: rgb(240, 199, 117); transform: translateX(65.984px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 94.3067%; top: -5.67279%; width: 6.41018px; height: 11.3469px; border-radius: 50%; background: rgb(221, 60, 60); transform: translateX(42.2441px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 23.7891%; top: -10.857%; width: 9.32108px; height: 7.25345px; border-radius: 50%; background: rgb(163, 71, 209); transform: translateX(0.531476px) translateY(842.4px) rotate(-880.338deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 61.4311%; top: -14.3238%; width: 10.1678px; height: 11.5587px; border-radius: 50%; background: rgb(240, 199, 117); transform: translateX(74.2711px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 53.6483%; top: -11.0533%; width: 11.6135px; height: 11.3952px; border-radius: 50%; background: rgb(64, 191, 64); transform: translateX(-39.1533px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 78.5787%; top: -9.27936%; width: 6.99835px; height: 9.53542px; border-radius: 50%; background: rgb(221, 60, 60); transform: translateX(59.8157px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 7.13133%; top: -13.3249%; width: 8.07821px; height: 8.51118px; border-radius: 50%; background: rgb(223, 173, 73); transform: translateX(99.8266px) translateY(842.4px) rotate(114.812deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 34.9196%; top: -14.4018%; width: 10.496px; height: 7.70452px; border-radius: 50%; background: rgb(221, 60, 60); transform: translateX(12.957px) translateY(842.4px) rotate(-1046.04deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 26.4197%; top: -14.3363%; width: 9.05122px; height: 9.13137px; border-radius: 50%; background: rgb(60, 140, 221); transform: translateX(77.7395px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 45.0272%; top: -13.6851%; width: 6.97815px; height: 9.58615px; border-radius: 50%; background: rgb(60, 140, 221); transform: translateX(-32.9422px) translateY(842.4px) rotate(-457.626deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 99.784%; top: -14.3957%; width: 8.12439px; height: 10.019px; border-radius: 50%; background: rgb(60, 140, 221); transform: translateX(-44.806px) translateY(842.4px) rotate(-880.968deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 66.7407%; top: -7.79175%; width: 11.2132px; height: 9.42249px; border-radius: 50%; background: rgb(240, 199, 117); transform: translateX(37.904px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 62.7944%; top: -7.08923%; width: 8.79055px; height: 6.03142px; border-radius: 50%; background: rgb(240, 199, 117); transform: translateX(-74.9896px) translateY(842.4px) rotate(-236.009deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 86.046%; top: -8.02314%; width: 11.0144px; height: 7.31818px; border-radius: 50%; background: rgb(223, 173, 73); transform: translateX(-61.8098px) translateY(842.4px) rotate(755.598deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 42.1663%; top: -7.13942%; width: 7.29094px; height: 10.5511px; border-radius: 50%; background: rgb(64, 191, 64); transform: translateX(-46.253px) translateY(842.4px) rotate(-236.677deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 99.3147%; top: -11.749%; width: 8.92795px; height: 8.74316px; border-radius: 50%; background: rgb(223, 173, 73); transform: translateX(-88.6529px) translateY(842.4px) rotate(-105.275deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 12.0777%; top: -11.9002%; width: 10.7479px; height: 10.2161px; border-radius: 50%; background: rgb(64, 191, 64); transform: translateX(-25.1105px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 86.5452%; top: -8.67741%; width: 7.79856px; height: 9.42394px; border-radius: 50%; background: rgb(240, 199, 117); transform: translateX(-45.7704px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 62.5084%; top: -12.3651%; width: 7.91194px; height: 9.35885px; border-radius: 50%; background: rgb(163, 71, 209); transform: translateX(53.8722px) translateY(842.4px) rotate(-1073.99deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 41.6142%; top: -11.1369%; width: 11.2506px; height: 7.94745px; border-radius: 50%; background: rgb(163, 71, 209); transform: translateX(-37.4441px) translateY(842.4px) rotate(-335.429deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 66.4075%; top: -10.0214%; width: 6.81013px; height: 10.8325px; border-radius: 50%; background: rgb(60, 140, 221); transform: translateX(43.9457px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 38.9669%; top: -6.23425%; width: 9.79881px; height: 7.70463px; border-radius: 50%; background: rgb(60, 140, 221); transform: translateX(26.2622px) translateY(842.4px) rotate(816.838deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 57.3968%; top: -12.7159%; width: 6.40615px; height: 6.13703px; border-radius: 50%; background: rgb(223, 173, 73); transform: translateX(-5.57589px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 7.83554%; top: -7.02291%; width: 6.1761px; height: 8.53046px; border-radius: 50%; background: rgb(221, 60, 60); transform: translateX(-74.3714px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 63.0137%; top: -6.20016%; width: 9.49174px; height: 10.0947px; border-radius: 50%; background: rgb(240, 199, 117); transform: translateX(71.3527px) translateY(842.4px) rotate(-971.251deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 73.9574%; top: -10.7791%; width: 9.44667px; height: 11.3303px; border-radius: 50%; background: rgb(240, 199, 117); transform: translateX(-86.6267px) translateY(842.4px) rotate(-119.446deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 90.7428%; top: -11.3268%; width: 10.6356px; height: 11.5394px; border-radius: 50%; background: rgb(64, 191, 64); transform: translateX(-34.769px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 19.9282%; top: -9.6757%; width: 10.3104px; height: 9.12381px; border-radius: 50%; background: rgb(64, 191, 64); transform: translateX(85.9064px) translateY(842.4px) rotate(128.933deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 39.947%; top: -8.53285%; width: 10.5569px; height: 6.4805px; border-radius: 50%; background: rgb(64, 191, 64); transform: translateX(-5.00805px) translateY(842.4px) rotate(154.451deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 15.2511%; top: -13.1626%; width: 10.1427px; height: 10.9016px; border-radius: 50%; background: rgb(163, 71, 209); transform: translateX(-92.0546px) translateY(842.4px) rotate(805.725deg); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 57.2474%; top: -5.30461%; width: 7.6966px; height: 8.12091px; border-radius: 50%; background: rgb(64, 191, 64); transform: translateX(-67.9519px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 33.6747%; top: -14.1383%; width: 6.70566px; height: 11.5148px; border-radius: 50%; background: rgb(163, 71, 209); transform: translateX(-28.8457px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 87.5996%; top: -12.3773%; width: 8.78911px; height: 7.65536px; border-radius: 50%; background: rgb(223, 173, 73); transform: translateX(-6.10001px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 81.1755%; top: -6.46731%; width: 9.77558px; height: 6.88878px; border-radius: 50%; background: rgb(60, 140, 221); transform: translateX(-34.6429px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 34.8655%; top: -13.2644%; width: 10.6375px; height: 8.55037px; border-radius: 50%; background: rgb(64, 191, 64); transform: translateX(-45.3341px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 92.0685%; top: -12.998%; width: 6.38855px; height: 10.5723px; border-radius: 50%; background: rgb(240, 199, 117); transform: translateX(-27.204px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                    <div class="absolute"
+                                        style="left: 24.3316%; top: -5.38658%; width: 9.13916px; height: 6.37419px; border-radius: 50%; background: rgb(221, 60, 60); transform: translateX(-96.9274px) translateY(842.4px); opacity: 0;">
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="py-16 md:py-20 px-6 relative overflow-hidden sr"
+                            style="opacity: 1; transform: none;"><svg
+                                class="absolute top-0 left-1/2 w-[calc(100%-5rem)] max-w-xl -translate-x-1/2"
+                                fill="none" style="color: rgb(107, 125, 85);" viewbox="0 0 400 40"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 20 Q50 5 100 20 Q150 35 200 20 Q250 5 300 20 Q350 35 400 20" opacity="0.3"
+                                    stroke="currentColor" stroke-width="1"></path>
+                                <path d="M0 20 Q50 10 100 20 Q150 30 200 20 Q250 10 300 20 Q350 30 400 20" opacity="0.2"
+                                    stroke="currentColor" stroke-width="0.5"></path>
+                                <circle cx="50" cy="27.979959892832436" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="100" cy="21.12896006447894" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="150" cy="12.179759058679224" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="200" cy="17.764676014408593" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="250" cy="27.50399981419791" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="300" cy="23.296947881934052" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="350" cy="12.96243392022664" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                            </svg>
+                            <div class="text-center"><svg class="lucide lucide-clock mx-auto text-primary mb-3"
+                                    fill="none" height="28" stroke="currentColor" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="28"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                <h2 class="font-calligraphy text-4xl md:text-5xl text-primary mb-2">Wedding Events</h2>
+                                <div class="flex items-center justify-center gap-3 my-6">
+                                    <div class="w-16 h-px bg-primary/30"></div><svg
+                                        class="lucide lucide-heart text-primary opacity-50" fill="currentColor"
+                                        height="10" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                        stroke-width="2" viewbox="0 0 24 24" width="10"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z">
+                                        </path>
+                                    </svg>
+                                    <div class="w-16 h-px bg-primary/30"></div>
+                                </div>
+                            </div>
+                            <div class="max-w-md mx-auto space-y-8">
+                                <div>
+                                    <div class="flex items-center gap-3 mb-4">
+                                        <div class="h-px flex-1 bg-primary/30"></div>
+                                        <p
+                                            class="font-display text-sm md:text-base font-semibold uppercase tracking-[0.15em] text-primary text-center">
+                                            Sunday, 31st January 2027</p>
+                                        <div class="h-px flex-1 bg-primary/30"></div>
+                                    </div>
+                                    <div class="space-y-4">
+                                        <div class="flex gap-4 items-baseline"><span
+                                                class="w-20 shrink-0 text-right text-sm font-semibold text-foreground tabular-nums">10:00
+                                                AM<br /><small style="font-weight:500;opacity:.7">onwards</small></span>
+                                            <div class="flex-1 min-w-0 border-l border-primary/30 pl-4">
+                                                <p
+                                                    class="text-primary font-display font-semibold text-lg leading-tight break-words">
+                                                    Mehndi Function</p>
+                                                <p
+                                                    class="text-sm text-muted-foreground mt-1 whitespace-pre-wrap break-words leading-relaxed">
+                                                    Signature Resort, Narmadapuram (M.P.)</p>
+                                                <p
+                                                    class="text-sm text-muted-foreground mt-1 whitespace-pre-wrap break-words leading-relaxed">
+                                                    Dress Code: Green Colour</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="flex items-center gap-3 mb-4">
+                                        <div class="h-px flex-1 bg-primary/30"></div>
+                                        <p
+                                            class="font-display text-sm md:text-base font-semibold uppercase tracking-[0.15em] text-primary text-center">
+                                            Monday, 1st February 2027</p>
+                                        <div class="h-px flex-1 bg-primary/30"></div>
+                                    </div>
+                                    <div class="space-y-4">
+                                        <div class="flex gap-4 items-baseline"><span
+                                                class="w-20 shrink-0 text-right text-sm font-semibold text-foreground tabular-nums">03:00
+                                                PM<br /><small style="font-weight:500;opacity:.7">onwards</small></span>
+                                            <div class="flex-1 min-w-0 border-l border-primary/30 pl-4">
+                                                <p
+                                                    class="text-primary font-display font-semibold text-lg leading-tight break-words">
+                                                    Carnival</p>
+                                                <p
+                                                    class="text-sm text-muted-foreground mt-1 whitespace-pre-wrap break-words leading-relaxed">
+                                                    Signature Resort, Narmadapuram (M.P.)</p>
+                                                <p
+                                                    class="text-sm text-muted-foreground mt-1 whitespace-pre-wrap break-words leading-relaxed">
+                                                    Games • Food • Music • Fun</p>
+                                                <p
+                                                    class="text-sm text-muted-foreground mt-1 whitespace-pre-wrap break-words leading-relaxed">
+                                                    Dress Code: Pink Colour</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex gap-4 items-baseline"><span
+                                                class="w-20 shrink-0 text-right text-sm font-semibold text-foreground tabular-nums">07:00
+                                                PM<br /><small style="font-weight:500;opacity:.7">onwards</small></span>
+                                            <div class="flex-1 min-w-0 border-l border-primary/30 pl-4">
+                                                <p
+                                                    class="text-primary font-display font-semibold text-lg leading-tight break-words">
+                                                    Engagement &amp; Sangeet</p>
+                                                <p
+                                                    class="text-sm text-muted-foreground mt-1 whitespace-pre-wrap break-words leading-relaxed">
+                                                    Signature Resort, Narmadapuram (M.P.)</p>
+                                                <p
+                                                    class="text-sm text-muted-foreground mt-1 whitespace-pre-wrap break-words leading-relaxed">
+                                                    Dress Code: Western / Ethnic Festive</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="flex items-center gap-3 mb-4">
+                                        <div class="h-px flex-1 bg-primary/30"></div>
+                                        <p
+                                            class="font-display text-sm md:text-base font-semibold uppercase tracking-[0.15em] text-primary text-center">
+                                            Tuesday, 2nd February 2027</p>
+                                        <div class="h-px flex-1 bg-primary/30"></div>
+                                    </div>
+                                    <div class="space-y-4">
+                                        <div class="flex gap-4 items-baseline"><span
+                                                class="w-20 shrink-0 text-right text-sm font-semibold text-foreground tabular-nums">10:00
+                                                AM<br /><small style="font-weight:500;opacity:.7">onwards</small></span>
+                                            <div class="flex-1 min-w-0 border-l border-primary/30 pl-4">
+                                                <p
+                                                    class="text-primary font-display font-semibold text-lg leading-tight break-words">
+                                                    Wedding Ceremony</p>
+                                                <p
+                                                    class="text-sm text-muted-foreground mt-1 whitespace-pre-wrap break-words leading-relaxed">
+                                                    Signature Resort, Narmadapuram (M.P.)</p>
+                                                <p
+                                                    class="text-sm text-muted-foreground mt-1 whitespace-pre-wrap break-words leading-relaxed">
+                                                    Dress Code: Rust Orange</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex gap-4 items-baseline"><span
+                                                class="w-20 shrink-0 text-right text-sm font-semibold text-foreground tabular-nums">07:00
+                                                PM<br /><small style="font-weight:500;opacity:.7">onwards</small></span>
+                                            <div class="flex-1 min-w-0 border-l border-primary/30 pl-4">
+                                                <p
+                                                    class="text-primary font-display font-semibold text-lg leading-tight break-words">
+                                                    Grand Reception</p>
+                                                <p
+                                                    class="text-sm text-muted-foreground mt-1 whitespace-pre-wrap break-words leading-relaxed">
+                                                    Signature Resort, Narmadapuram (M.P.)</p>
+                                                <p
+                                                    class="text-sm text-muted-foreground mt-1 whitespace-pre-wrap break-words leading-relaxed">
+                                                    Dress Code: Traditional Look</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="py-16 md:py-20 px-6 relative overflow-hidden sr"
+                            style="opacity: 1; transform: none;"><svg
+                                class="absolute top-0 left-1/2 w-[calc(100%-5rem)] max-w-xl -translate-x-1/2"
+                                fill="none" style="color: rgb(107, 125, 85);" viewbox="0 0 400 40"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 20 Q50 5 100 20 Q150 35 200 20 Q250 5 300 20 Q350 35 400 20" opacity="0.3"
+                                    stroke="currentColor" stroke-width="1"></path>
+                                <path d="M0 20 Q50 10 100 20 Q150 30 200 20 Q250 10 300 20 Q350 30 400 20" opacity="0.2"
+                                    stroke="currentColor" stroke-width="0.5"></path>
+                                <circle cx="50" cy="27.979959892832436" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="100" cy="21.12896006447894" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="150" cy="12.179759058679224" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="200" cy="17.764676014408593" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="250" cy="27.50399981419791" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="300" cy="23.296947881934052" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="350" cy="12.96243392022664" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                            </svg><svg class="lucide lucide-map-pin mx-auto text-primary mb-4" fill="none" height="28"
+                                stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                viewbox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                                </path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <h2 class="font-calligraphy text-4xl md:text-5xl text-primary mb-2 text-center">Venue</h2>
+                            <div class="flex items-center justify-center gap-3 my-6">
+                                <div class="w-16 h-px bg-primary/30"></div><svg
+                                    class="lucide lucide-heart text-primary opacity-50" fill="currentColor" height="10"
+                                    stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2" viewbox="0 0 24 24" width="10" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z">
+                                    </path>
+                                </svg>
+                                <div class="w-16 h-px bg-primary/30"></div>
+                            </div>
+                            <div class="text-center mb-8">
+                                <p class="font-display text-xl font-semibold mb-2">Signature Resort</p>
+                                <p class="text-muted-foreground">Narmadapuram (M.P.)</p>
+                                <p class="text-muted-foreground text-sm mt-3">Carnival, Mehndi, Engagement &amp; Sangeet,
+                                    Wedding Ceremony and Grand Reception</p>
+                                <!-- <p class="text-muted-foreground text-sm mt-3"><b>Mehndi Function:</b> Sant Kripa Palace,
+                                    Near Railway Station, Narmadapuram (M.P.)</p> -->
+                            </div>
+                            <div class="max-w-2xl mx-auto rounded-xl overflow-hidden shadow-elegant mb-8"><iframe
+                                    allowfullscreen="" height="300" loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade"
+                                    src="https://www.google.com/maps?q=Signature+Resort+Narmadapuram+Madhya+Pradesh&amp;output=embed"
+                                    style="border: 0px;" title="Venue Map" width="100%"></iframe></div>
+                            <div class="max-w-sm mx-auto text-center"><a
+                                    href="https://www.google.com/maps/search/?api=1&amp;query=Signature+Resort+Narmadapuram"
+                                    rel="noopener"
+                                    style="display:inline-block;padding:.6rem 1.3rem;border-radius:999px;background:#3E5634;color:#fff;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none"
+                                    target="_blank">View on Google Maps</a></div>
+                        </section>
+                        <section class="py-16 md:py-20 px-6 relative overflow-hidden sr"
+                            style="opacity: 1; transform: none;"><svg
+                                class="absolute top-0 left-1/2 w-[calc(100%-5rem)] max-w-xl -translate-x-1/2"
+                                fill="none" style="color: rgb(107, 125, 85);" viewbox="0 0 400 40"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 20 Q50 5 100 20 Q150 35 200 20 Q250 5 300 20 Q350 35 400 20" opacity="0.3"
+                                    stroke="currentColor" stroke-width="1"></path>
+                                <path d="M0 20 Q50 10 100 20 Q150 30 200 20 Q250 10 300 20 Q350 30 400 20" opacity="0.2"
+                                    stroke="currentColor" stroke-width="0.5"></path>
+                                <circle cx="50" cy="27.979959892832436" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="100" cy="21.12896006447894" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="150" cy="12.179759058679224" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="200" cy="17.764676014408593" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="250" cy="27.50399981419791" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="300" cy="23.296947881934052" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="350" cy="12.96243392022664" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                            </svg><svg class="lucide lucide-shirt mx-auto text-primary mb-3" fill="none" height="28"
+                                stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                viewbox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z">
+                                </path>
+                            </svg>
+                            <h2 class="font-calligraphy text-4xl md:text-5xl text-primary mb-2 text-center">Dress Code
+                            </h2>
+                            <div class="flex items-center justify-center gap-3 my-6">
+                                <div class="w-16 h-px bg-primary/30"></div><svg
+                                    class="lucide lucide-heart text-primary opacity-50" fill="currentColor" height="10"
+                                    stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2" viewbox="0 0 24 24" width="10" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z">
+                                    </path>
+                                </svg>
+                                <div class="w-16 h-px bg-primary/30"></div>
+                            </div>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-xl mx-auto">
+                                <div class="text-center py-3">
+                                    <h3 class="font-display text-lg font-semibold mb-3 text-primary">Mehndi Function
+                                    </h3>
+                                    <div class="w-10 h-px bg-primary/30 mx-auto mb-4"></div>
+                                    <p class="text-muted-foreground text-sm leading-relaxed"><span
+                                            style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#5d7a4a;margin-right:8px;vertical-align:middle;box-shadow:0 0 0 1px rgba(0,0,0,.15)"></span>Green
+                                        Colour</p>
+                                </div>
+                                <div class="text-center py-3">
+                                    <h3 class="font-display text-lg font-semibold mb-3 text-primary">Carnival</h3>
+                                    <div class="w-10 h-px bg-primary/30 mx-auto mb-4"></div>
+                                    <p class="text-muted-foreground text-sm leading-relaxed"><span
+                                            style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#e08aa0;margin-right:8px;vertical-align:middle;box-shadow:0 0 0 1px rgba(0,0,0,.15)"></span>Pink
+                                        Colour</p>
+                                </div>
+                                <div class="text-center py-3">
+                                    <h3 class="font-display text-lg font-semibold mb-3 text-primary">Engagement &amp;
+                                        Sangeet</h3>
+                                    <div class="w-10 h-px bg-primary/30 mx-auto mb-4"></div>
+                                    <p class="text-muted-foreground text-sm leading-relaxed">Western / Ethnic Festive
+                                    </p>
+                                </div>
+                                <div class="text-center py-3">
+                                    <h3 class="font-display text-lg font-semibold mb-3 text-primary">Wedding Ceremony
+                                    </h3>
+                                    <div class="w-10 h-px bg-primary/30 mx-auto mb-4"></div>
+                                    <p class="text-muted-foreground text-sm leading-relaxed"><span
+                                            style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#b7410e;margin-right:8px;vertical-align:middle;box-shadow:0 0 0 1px rgba(0,0,0,.15)"></span>Rust
+                                        Orange</p>
+                                </div>
+                                <div class="text-center py-3">
+                                    <h3 class="font-display text-lg font-semibold mb-3 text-primary">Grand Reception
+                                    </h3>
+                                    <div class="w-10 h-px bg-primary/30 mx-auto mb-4"></div>
+                                    <p class="text-muted-foreground text-sm leading-relaxed">Traditional Look</p>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="py-16 md:py-20 px-6 relative overflow-hidden sr"
+                            style="opacity: 1; transform: none;"><svg
+                                class="absolute top-0 left-1/2 w-[calc(100%-5rem)] max-w-xl -translate-x-1/2"
+                                fill="none" style="color: rgb(107, 125, 85);" viewbox="0 0 400 40"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 20 Q50 5 100 20 Q150 35 200 20 Q250 5 300 20 Q350 35 400 20" opacity="0.3"
+                                    stroke="currentColor" stroke-width="1"></path>
+                                <path d="M0 20 Q50 10 100 20 Q150 30 200 20 Q250 10 300 20 Q350 30 400 20" opacity="0.2"
+                                    stroke="currentColor" stroke-width="0.5"></path>
+                                <circle cx="50" cy="27.979959892832436" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="100" cy="21.12896006447894" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="150" cy="12.179759058679224" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="200" cy="17.764676014408593" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="250" cy="27.50399981419791" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="300" cy="23.296947881934052" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="350" cy="12.96243392022664" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                            </svg><svg class="lucide lucide-gift mx-auto text-primary mb-3" fill="none" height="28"
+                                stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                viewbox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg">
+                                <rect height="4" rx="1" width="18" x="3" y="8"></rect>
+                                <path d="M12 8v13"></path>
+                                <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"></path>
+                                <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5">
+                                </path>
+                            </svg>
+                            <h2 class="font-calligraphy text-4xl md:text-5xl text-primary mb-2 text-center">Gifts</h2>
+                            <div class="flex items-center justify-center gap-3 my-6">
+                                <div class="w-16 h-px bg-primary/30"></div><svg
+                                    class="lucide lucide-heart text-primary opacity-50" fill="currentColor" height="10"
+                                    stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2" viewbox="0 0 24 24" width="10" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z">
+                                    </path>
+                                </svg>
+                                <div class="w-16 h-px bg-primary/30"></div>
+                            </div>
+                            <div class="max-w-md mx-auto text-center">
+                                <p class="text-muted-foreground whitespace-pre-line leading-relaxed break-words">
+                                    <span>Your love, blessings, and presence are the greatest gifts we could ever ask
+                                        for.</span></p>
+                            </div>
+                        </section>
+                        <section class="py-16 md:py-20 px-6 relative overflow-hidden sr"
+                            style="opacity: 1; transform: none;"><svg
+                                class="absolute top-0 left-1/2 w-[calc(100%-5rem)] max-w-xl -translate-x-1/2"
+                                fill="none" style="color: rgb(107, 125, 85);" viewbox="0 0 400 40"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 20 Q50 5 100 20 Q150 35 200 20 Q250 5 300 20 Q350 35 400 20" opacity="0.3"
+                                    stroke="currentColor" stroke-width="1"></path>
+                                <path d="M0 20 Q50 10 100 20 Q150 30 200 20 Q250 10 300 20 Q350 30 400 20" opacity="0.2"
+                                    stroke="currentColor" stroke-width="0.5"></path>
+                                <circle cx="50" cy="27.979959892832436" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="100" cy="21.12896006447894" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="150" cy="12.179759058679224" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="200" cy="17.764676014408593" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="250" cy="27.50399981419791" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="300" cy="23.296947881934052" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                                <circle cx="350" cy="12.96243392022664" fill="currentColor" opacity="0.25" r="2">
+                                </circle>
+                            </svg><svg class="absolute bottom-4 left-4 w-16 h-16 text-primary opacity-20 -scale-y-100"
+                                fill="none" viewbox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M5 5C5 5 20 10 30 25C40 40 35 55 25 60C15 65 10 55 15 45C20 35 35 30 45 35C55 40 50 55 40 60"
+                                    opacity="0.5" stroke="currentColor" stroke-linecap="round" stroke-width="1"></path>
+                                <path d="M10 2C10 2 25 8 32 20C39 32 36 42 30 46" opacity="0.3" stroke="currentColor"
+                                    stroke-linecap="round" stroke-width="0.8"></path>
+                                <circle cx="30" cy="25" fill="currentColor" opacity="0.4" r="2"></circle>
+                                <circle cx="25" cy="60" fill="currentColor" opacity="0.3" r="1.5"></circle>
+                                <circle cx="45" cy="35" fill="currentColor" opacity="0.3" r="1.5"></circle>
+                            </svg><svg
+                                class="absolute bottom-4 right-4 w-16 h-16 text-primary opacity-20 -scale-x-100 -scale-y-100"
+                                fill="none" viewbox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M5 5C5 5 20 10 30 25C40 40 35 55 25 60C15 65 10 55 15 45C20 35 35 30 45 35C55 40 50 55 40 60"
+                                    opacity="0.5" stroke="currentColor" stroke-linecap="round" stroke-width="1"></path>
+                                <path d="M10 2C10 2 25 8 32 20C39 32 36 42 30 46" opacity="0.3" stroke="currentColor"
+                                    stroke-linecap="round" stroke-width="0.8"></path>
+                                <circle cx="30" cy="25" fill="currentColor" opacity="0.4" r="2"></circle>
+                                <circle cx="25" cy="60" fill="currentColor" opacity="0.3" r="1.5"></circle>
+                                <circle cx="45" cy="35" fill="currentColor" opacity="0.3" r="1.5"></circle>
+                            </svg><svg class="lucide lucide-mail mx-auto text-primary mb-3" fill="none" height="28"
+                                stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                viewbox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg">
+                                <rect height="16" rx="2" width="20" x="2" y="4"></rect>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                            </svg>
+                            <h2 class="font-calligraphy text-4xl md:text-5xl text-primary mb-3 text-center">RSVP</h2>
+                            <div class="flex items-center justify-center gap-3 my-6">
+                                <div class="w-16 h-px bg-primary/30"></div><svg
+                                    class="lucide lucide-heart text-primary opacity-50" fill="currentColor" height="10"
+                                    stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2" viewbox="0 0 24 24" width="10" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z">
+                                    </path>
+                                </svg>
+                                <div class="w-16 h-px bg-primary/30"></div>
+                            </div>
+                            <form class="max-w-md mx-auto space-y-4" id="rsvp">
+                                <div class="space-y-2"><label
+                                        class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-foreground">Your
+                                        Name<span aria-hidden="true"
+                                            class="text-destructive ml-0.5">*</span></label><input
+                                        aria-label="Your Name"
+                                        class="flex h-10 w-full rounded-md border px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground focus-visible:outline-none focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm bg-[hsl(var(--artwork-field)/0.94)] text-foreground border-primary/50 shadow-sm placeholder:text-muted-foreground focus-visible:ring-2 focus-visible:ring-primary/60"
+                                        placeholder="Your full name" required="" value="" /></div>
+                                <div class="space-y-2"><label
+                                        class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-foreground flex items-center gap-2"><svg
+                                            class="lucide lucide-users" fill="none" height="14" stroke="currentColor"
+                                            stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                                            <circle cx="9" cy="7" r="4"></circle>
+                                            <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                        </svg> Will you be attending?<span aria-hidden="true"
+                                            class="text-destructive ml-0.5">*</span></label><select class="rsvp-select"
+                                        id="attend" required="">
+                                        <option value="">Select...</option>
+                                        <option value="yes">Yes, I'll be there!</option>
+                                        <option value="no">Sorry, I can't make it</option>
+                                    </select></div>
+                                <div class="space-y-2"><label
+                                        class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-foreground">Your
+                                        Message</label><textarea aria-label="Your Message"
+                                        class="flex min-h-[80px] w-full rounded-md border px-3 py-2 text-sm ring-offset-background focus-visible:outline-none focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 bg-[hsl(var(--artwork-field)/0.94)] text-foreground border-primary/50 shadow-sm placeholder:text-muted-foreground focus-visible:ring-2 focus-visible:ring-primary/60"
+                                        placeholder="Write your wishes..." rows="3"></textarea></div><button
+                                    class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:bg-primary/90 h-10 px-4 py-2 w-full bg-primary text-primary-foreground hover:opacity-90 shadow-gold"
+                                    type="submit">Send Message</button>
+                            </form>
+                        </section>
+                        <div class="[&amp;&gt;section]:px-12 min-[400px]:[&amp;&gt;section]:px-[4.5rem] sm:[&amp;&gt;section]:px-20 md:[&amp;&gt;section]:px-24"
+                            style="--artwork-field: 38 45% 90%; background-image: url(assets/royal-grace-end-bg.jpg); background-position: center bottom; background-repeat: no-repeat; background-size: 100% auto;">
+                            <section class="py-16 md:py-20 px-6 relative overflow-hidden sr"
+                                style="opacity: 1; transform: none;"><svg
+                                    class="absolute top-0 left-1/2 w-[calc(100%-5rem)] max-w-xl -translate-x-1/2"
+                                    fill="none" style="color: rgb(107, 125, 85);" viewbox="0 0 400 40"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M0 20 Q50 5 100 20 Q150 35 200 20 Q250 5 300 20 Q350 35 400 20"
+                                        opacity="0.3" stroke="currentColor" stroke-width="1"></path>
+                                    <path d="M0 20 Q50 10 100 20 Q150 30 200 20 Q250 10 300 20 Q350 30 400 20"
+                                        opacity="0.2" stroke="currentColor" stroke-width="0.5"></path>
+                                    <circle cx="50" cy="27.979959892832436" fill="currentColor" opacity="0.25" r="2">
+                                    </circle>
+                                    <circle cx="100" cy="21.12896006447894" fill="currentColor" opacity="0.25" r="2">
+                                    </circle>
+                                    <circle cx="150" cy="12.179759058679224" fill="currentColor" opacity="0.25" r="2">
+                                    </circle>
+                                    <circle cx="200" cy="17.764676014408593" fill="currentColor" opacity="0.25" r="2">
+                                    </circle>
+                                    <circle cx="250" cy="27.50399981419791" fill="currentColor" opacity="0.25" r="2">
+                                    </circle>
+                                    <circle cx="300" cy="23.296947881934052" fill="currentColor" opacity="0.25" r="2">
+                                    </circle>
+                                    <circle cx="350" cy="12.96243392022664" fill="currentColor" opacity="0.25" r="2">
+                                    </circle>
+                                </svg>
+                                <div class="max-w-lg mx-auto text-center"><svg class="w-full text-primary mb-8"
+                                        fill="none" viewbox="0 0 400 40" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M0 20 Q50 5 100 20 Q150 35 200 20 Q250 5 300 20 Q350 35 400 20"
+                                            opacity="0.3" stroke="currentColor" stroke-width="1"></path>
+                                        <path d="M0 20 Q50 10 100 20 Q150 30 200 20 Q250 10 300 20 Q350 30 400 20"
+                                            opacity="0.2" stroke="currentColor" stroke-width="0.5"></path>
+                                        <circle cx="50" cy="27.979959892832436" fill="currentColor" opacity="0.25"
+                                            r="2"></circle>
+                                        <circle cx="100" cy="21.12896006447894" fill="currentColor" opacity="0.25"
+                                            r="2"></circle>
+                                        <circle cx="150" cy="12.179759058679224" fill="currentColor" opacity="0.25"
+                                            r="2"></circle>
+                                        <circle cx="200" cy="17.764676014408593" fill="currentColor" opacity="0.25"
+                                            r="2"></circle>
+                                        <circle cx="250" cy="27.50399981419791" fill="currentColor" opacity="0.25"
+                                            r="2"></circle>
+                                        <circle cx="300" cy="23.296947881934052" fill="currentColor" opacity="0.25"
+                                            r="2"></circle>
+                                        <circle cx="350" cy="12.96243392022664" fill="currentColor" opacity="0.25"
+                                            r="2"></circle>
+                                    </svg>
+                                    <p
+                                        class="font-calligraphy text-4xl md:text-5xl text-primary leading-relaxed mb-4 whitespace-pre-line">
+                                        We can't wait to celebrate with you!</p>
+                                    <p class="font-calligraphy text-2xl text-muted-foreground whitespace-pre-line">With
+                                        Love
+                                        Anshika &amp; Suraj</p><svg class="w-full text-primary mt-8 rotate-180"
+                                        fill="none" viewbox="0 0 400 40" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M0 20 Q50 5 100 20 Q150 35 200 20 Q250 5 300 20 Q350 35 400 20"
+                                            opacity="0.3" stroke="currentColor" stroke-width="1"></path>
+                                        <path d="M0 20 Q50 10 100 20 Q150 30 200 20 Q250 10 300 20 Q350 30 400 20"
+                                            opacity="0.2" stroke="currentColor" stroke-width="0.5"></path>
+                                        <circle cx="50" cy="27.979959892832436" fill="currentColor" opacity="0.25"
+                                            r="2"></circle>
+                                        <circle cx="100" cy="21.12896006447894" fill="currentColor" opacity="0.25"
+                                            r="2"></circle>
+                                        <circle cx="150" cy="12.179759058679224" fill="currentColor" opacity="0.25"
+                                            r="2"></circle>
+                                        <circle cx="200" cy="17.764676014408593" fill="currentColor" opacity="0.25"
+                                            r="2"></circle>
+                                        <circle cx="250" cy="27.50399981419791" fill="currentColor" opacity="0.25"
+                                            r="2"></circle>
+                                        <circle cx="300" cy="23.296947881934052" fill="currentColor" opacity="0.25"
+                                            r="2"></circle>
+                                        <circle cx="350" cy="12.96243392022664" fill="currentColor" opacity="0.25"
+                                            r="2"></circle>
+                                    </svg>
+                                </div>
+                            </section>
+                            <footer class="py-10 px-9 md:px-12 text-center relative border-t border-border"><svg
+                                    class="absolute top-2 left-2 w-12 h-12 text-primary opacity-15" fill="none"
+                                    viewbox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M5 5C5 5 20 10 30 25C40 40 35 55 25 60C15 65 10 55 15 45C20 35 35 30 45 35C55 40 50 55 40 60"
+                                        opacity="0.5" stroke="currentColor" stroke-linecap="round" stroke-width="1">
+                                    </path>
+                                    <path d="M10 2C10 2 25 8 32 20C39 32 36 42 30 46" opacity="0.3"
+                                        stroke="currentColor" stroke-linecap="round" stroke-width="0.8"></path>
+                                    <circle cx="30" cy="25" fill="currentColor" opacity="0.4" r="2"></circle>
+                                    <circle cx="25" cy="60" fill="currentColor" opacity="0.3" r="1.5"></circle>
+                                    <circle cx="45" cy="35" fill="currentColor" opacity="0.3" r="1.5"></circle>
+                                </svg><svg class="absolute top-2 right-2 w-12 h-12 text-primary opacity-15 -scale-x-100"
+                                    fill="none" viewbox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M5 5C5 5 20 10 30 25C40 40 35 55 25 60C15 65 10 55 15 45C20 35 35 30 45 35C55 40 50 55 40 60"
+                                        opacity="0.5" stroke="currentColor" stroke-linecap="round" stroke-width="1">
+                                    </path>
+                                    <path d="M10 2C10 2 25 8 32 20C39 32 36 42 30 46" opacity="0.3"
+                                        stroke="currentColor" stroke-linecap="round" stroke-width="0.8"></path>
+                                    <circle cx="30" cy="25" fill="currentColor" opacity="0.4" r="2"></circle>
+                                    <circle cx="25" cy="60" fill="currentColor" opacity="0.3" r="1.5"></circle>
+                                    <circle cx="45" cy="35" fill="currentColor" opacity="0.3" r="1.5"></circle>
+                                </svg>
+                                <p
+                                    class="font-calligraphy text-xl text-primary whitespace-pre-line [overflow-wrap:anywhere]">
+                                    Anshika &amp; Suraj ♥ </p>
+                            </footer>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
